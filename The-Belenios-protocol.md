@@ -1,1 +1,1 @@
-check out the original project page [here]http://belenios.gforge.inria.fr/ and its [github repository]https://github.com/glondu/belenios
+check out the original project page [here](http://belenios.gforge.inria.fr/) and its [github repository](https://github.com/glondu/belenios)
