@@ -1,4 +1,4 @@
-Trustee's guide
+
 
 login to your code.vote server with your userid and password
 
