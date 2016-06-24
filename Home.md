@@ -6,7 +6,7 @@ this document gives you a line by line description of what's required to setup a
 
 ### création de l'instance de vote
 
-1. **root** crée et configure l'instance serveur et les types d'utilisateurs qui forment le système de vote
+1. [**root**](https://github.com/NicleDouarec/code.vote/wiki/Root's-guide) crée et configure l'instance serveur et les types d'utilisateurs qui forment le système de vote
 2. les acodes d'acces a **root** sont détruits.
 
 ### configuration de l'election
