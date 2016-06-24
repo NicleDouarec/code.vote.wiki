@@ -1,5 +1,3 @@
-## Trustee's guide
-
 0. login to your code.vote server with your userid and password
 
         $ SSH TrusteeID@code.vote
