@@ -1,0 +1,1 @@
+[Administrator's Guide](https://github.com/NicleDouarec/code.vote/wiki/Administrator's-Guide)
