@@ -1,4 +1,4 @@
-0. login to your code.vote server with your userid and password
+Login to your code.vote server with your userid and password
 
         $ SSH TrusteeID@code.vote
         TrusteeID@code.vote's password:
