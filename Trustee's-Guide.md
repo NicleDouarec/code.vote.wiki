@@ -7,7 +7,7 @@ Login to your code.vote server with your userid and password
 
 1. Generate a trustee keypair with the command line :
 
-        belenios-tool trustee-keygen --group /home/belenios/bin/demo/groups/default.json
+        belenios-tool trustee-keygen
 
 It will generate two files, `XXXXXXXX.pubkey` and `XXXXXXXX.privkey`, containing respectively the public and the private key.
 
