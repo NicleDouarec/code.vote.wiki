@@ -21,6 +21,10 @@ this document gives you a line by line description of what's required to setup a
 
 the voting can begin !
 
+
+***
+
+
 ### Voting periode
 
 1. l'**électeur** vote et chiffre son bulletin dans son navigateur web.
