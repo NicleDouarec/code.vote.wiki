@@ -23,7 +23,9 @@ Please ask us to create a server instance for you
 2. Edit `questions.json`
 
 3. create the **bulletin board**
+
       `belenios-tool mkelection --uuid $UUID --group default.json --template questions.json`
+
 to generate `election.json`
 the fingerprint of the election is 
 
