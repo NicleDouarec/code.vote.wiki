@@ -24,5 +24,5 @@ It will generate three files with `N` lines:
 2. publish `T.pubcreds`as `public_creds.txt` to the **bulletin board**
 3. distribute to each voter the private voting key corresponding to her identifier as per `T.privcreds'
 4. keep a copy of `T.privcreds' in a safe place
-5. erase all files with 
+5. erase all files with command line `rm -f *`
 
