@@ -31,12 +31,14 @@ the voting can begin !
 2. The **voter** validates the ballot and signs it using the authentication method setup by the **administrator**. A copy of the encrypted ballot is kept on her computer for verification purposes.
 3. The voter signs her ballot and sends it to the [**bulletin board**](https://github.com/NicleDouarec/code.vote/wiki/Bulletin-Board) to be posted publicly.
 4. When the voting period is over, the ballot list is frozen and the [**bulletin board**](https://github.com/NicleDouarec/code.vote/wiki/Bulletin-Board) cannot be modified any longer.
-Furthermore at any time :
-- chaque **electeur** peut modifier son vote jusqu'à la cloture de la période de vote. C'est le dernier bulletin qui est pris en compte dans le dépouillement.
-- chaque **électeur** peut verifier que son bulletin est bien présent dans l'urne numérique via le **bulletin board**
-- quiconque peut verifier que les bulletins de vote publiés sur le **bulletin board** sont bien valides
 
-### dépouillement
+Furthermore at any time :
+
+- before the closig of the voting period, a **voter** can amend her vote. The last posted ballot is used for tallying. others are ignored.
+- A **voter** can check that her ballot is in the ballot box of the [**bulletin board**](https://github.com/NicleDouarec/code.vote/wiki/Bulletin-Board).
+- Any internet user can check the validity of all ballots posted in the ballot box of the [**bulletin board**](https://github.com/NicleDouarec/code.vote/wiki/Bulletin-Board).
+
+### Tallyinf
 
 1. l'**administrateur** clôt le scrutin, le **bulletin board** est définitivement figé et ne peut plus être modifié par personne
 2. les **trustees** (commissiares) décryptent collectivement les résultats et les publie sur le **bulletin board**
