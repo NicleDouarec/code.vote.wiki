@@ -4,24 +4,24 @@ this document gives you a line by line description of what's required to setup a
 
 ## Organizing a digital poll with code.vote.
 
-### création de l'instance de vote
+### creation of the voting instance.
 
-1. [**root**](https://github.com/NicleDouarec/code.vote/wiki/Root's-guide) crée et configure l'instance serveur et les types d'utilisateurs qui forment le système de vote
-2. les codes d'acces a [**root**](https://github.com/NicleDouarec/code.vote/wiki/Root's-guide) sont détruits.
+1. [**root**](https://github.com/NicleDouarec/code.vote/wiki/Root's-guide) provisions and configure the server and the user types forming the voting system.
+2. Access codes to [**root**](https://github.com/NicleDouarec/code.vote/wiki/Root's-guide) are then destroyed.
 
-### configuration de l'election
+### configuring the election
 
-1. l'**administrateur** technique du crutin numérique initialise les parametres : UUID du crutin, type de scrutin, edition des questions et des choix et leurs options, date de debut et de fin de la période de vote.
-2. les **trustees** (commissaires) generent leurs clés de dépouillement et affichent leur clé publique sur le **bulletin board** (bureau de vote numérique))
+1. [**administrator**](https://github.com/NicleDouarec/code.vote/wiki/Administrator's-Guide) initializes the election parameters : election '#UUID', poll type, questions asked choice of answers and options, start and end times of voting period..
+2. [**Trustees**]  use '#UUID' to generate their private and public tallying keys and send the public keys to the [**administrator**](https://github.com/NicleDouarec/code.vote/wiki/Administrator's-Guide)
 
-### création du corps électoral
+### creating the voter's list
 
-1. le **census** (registre) enregistre les **electeurs** et leur remet leur clé (privée !) de vote et leur méthode d'authentification. A aucun moment les données personnelles de l'**electeur** ne sont transmises au **census**.
-2. lorsque l'enregistrement est clos le **census** publie la liste anonyme des clés publiques de vote sur le **bulletin board**
+1. [**census**](https://github.com/NicleDouarec/code.vote/wiki/Census-Guide) registers the **voters** and sends them their private voting key as welle a an authentification method. at any time the voters personal data are captured or stored by [**census**](https://github.com/NicleDouarec/code.vote/wiki/Census-Guide).
+2. Once the registering is closed,  [**census**](https://github.com/NicleDouarec/code.vote/wiki/Census-Guide) sends the voters public keys file to the election [**administrator**](https://github.com/NicleDouarec/code.vote/wiki/Administrator's-Guide)
 
-le scrutin est pret pour la période de vote.
+the voting can begin !
 
-### période de vote
+### Voting periode
 
 1. l'**électeur** vote et chiffre son bulletin dans son navigateur web.
 2. l'**electeur** valide le bulletin en le signant avec la methode d'authentifcation du registre. Une copie est conservée sur son ordinateur.
