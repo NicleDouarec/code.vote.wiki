@@ -42,6 +42,7 @@ Furthermore at any time :
 
 1. [**administrator**](https://github.com/NicleDouarec/code.vote/wiki/Administrator's-Guide) terminates the election, the [**bulletin board**](https://github.com/NicleDouarec/code.vote/wiki/Bulletin-Board) is definitely set to read only
 2. Each [**Trustee**](https://github.com/NicleDouarec/code.vote/wiki/Trustee's-Guide) decrypts partially the ballots and send the output to the [**administrator**](https://github.com/NicleDouarec/code.vote/wiki/Administrator's-Guide).
-3. [**administrator**](https://github.com/NicleDouarec/code.vote/wiki/Administrator's-Guide) tallies the election using the trustees partial decryptions  and concatenates the results.
+3. [**administrator**](https://github.com/NicleDouarec/code.vote/wiki/Administrator's-Guide) tallies the election using the trustees partial decryptions and concatenates the results.
 
-le résultat du vote est public et vérifiable a l'iade des parametres affichés sur le **bulletin board**.
+The election parameters posted on the [**bulletin board**](https://github.com/NicleDouarec/code.vote/wiki/Bulletin-Board) enable any internet user to perform the tally and check the results of the election.
+
