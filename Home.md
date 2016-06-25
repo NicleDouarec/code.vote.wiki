@@ -28,11 +28,10 @@ the voting can begin !
 ### Voting period
 
 1. The **voter** choses her answer to the questions and encrypts her ballot in the web browser.
-2. The **voter** validates the ballot and signs it using the authentication method setup by the **administrator**. Une copie est conservée sur son ordinateur.
-3. l'**electeur** envoie son bulletin de vote chiffré signé au **bulletin board** qui le publie.
-4. a la fin de la période de vote le scrutin est figé et toute modification du **bulletin board** est impossible
-
-qui plus est à tout moment :
+2. The **voter** validates the ballot and signs it using the authentication method setup by the **administrator**. A copy of the encrypted ballot is kept on her computer for verification purposes.
+3. The voter signs her ballot and sends it to the [**bulletin board**](https://github.com/NicleDouarec/code.vote/wiki/Bulletin-Board) to be posted publicly.
+4. When the voting period is over, the ballot list is frozen and the [**bulletin board**](https://github.com/NicleDouarec/code.vote/wiki/Bulletin-Board) cannot be modified any longer.
+Furthermore at any time :
 - chaque **electeur** peut modifier son vote jusqu'à la cloture de la période de vote. C'est le dernier bulletin qui est pris en compte dans le dépouillement.
 - chaque **électeur** peut verifier que son bulletin est bien présent dans l'urne numérique via le **bulletin board**
 - quiconque peut verifier que les bulletins de vote publiés sur le **bulletin board** sont bien valides
