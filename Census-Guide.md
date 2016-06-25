@@ -20,6 +20,9 @@ It will generate three files with `N` lines:
  * `T.hashcreds`: each line of this file contains, for each identifier in
    `T.privcreds`, the hash of the corresponding public key.
 
-1. Destroy `T.hashcreds`
+1. destroy `T.hashcreds`
 2. publish `T.pubcreds`as `public_creds.txt` to the **bulletin board**
-3. distribute to each voter the private voting key corresponding to her identifier as per `T.privcreds`
+3. distribute to each voter the private voting key corresponding to her identifier as per `T.privcreds'
+4. keep a copy of `T.privcreds' in a safe place
+5. erase all files with 
+
