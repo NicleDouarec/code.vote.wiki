@@ -38,10 +38,10 @@ Furthermore at any time :
 - A **voter** can check that her ballot is in the ballot box of the [**bulletin board**](https://github.com/NicleDouarec/code.vote/wiki/Bulletin-Board).
 - Any internet user can check the validity of all ballots posted in the ballot box of the [**bulletin board**](https://github.com/NicleDouarec/code.vote/wiki/Bulletin-Board).
 
-### Tallyinf
+### Tallying
 
-1. l'**administrateur** clôt le scrutin, le **bulletin board** est définitivement figé et ne peut plus être modifié par personne
-2. les **trustees** (commissiares) décryptent collectivement les résultats et les publie sur le **bulletin board**
-3. l'**adnministrateur** agrege et vérifie les résultats.
+1. [**administrator**](https://github.com/NicleDouarec/code.vote/wiki/Administrator's-Guide) terminates the election, the [**bulletin board**](https://github.com/NicleDouarec/code.vote/wiki/Bulletin-Board) is definitely set to read only
+2. Each [**Trustee**](https://github.com/NicleDouarec/code.vote/wiki/Trustee's-Guide) decrypts partially the ballots and send the output to the [**administrator**](https://github.com/NicleDouarec/code.vote/wiki/Administrator's-Guide).
+3. [**administrator**](https://github.com/NicleDouarec/code.vote/wiki/Administrator's-Guide) tallies the election using the trustees partial decryptions  and concatenates the results.
 
 le résultat du vote est public et vérifiable a l'iade des parametres affichés sur le **bulletin board**.
