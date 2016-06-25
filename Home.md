@@ -27,8 +27,8 @@ the voting can begin !
 
 ### Voting periode
 
-1. l'**électeur** vote et chiffre son bulletin dans son navigateur web.
-2. l'**electeur** valide le bulletin en le signant avec la methode d'authentifcation du registre. Une copie est conservée sur son ordinateur.
+1. The **voter** choses her answer to the questions and encrypts her ballot in the web browser.
+2. The **voter** validates the ballot and signs it using the authentication method setup by the **administrator**. Une copie est conservée sur son ordinateur.
 3. l'**electeur** envoie son bulletin de vote chiffré signé au **bulletin board** qui le publie.
 4. a la fin de la période de vote le scrutin est figé et toute modification du **bulletin board** est impossible
 
