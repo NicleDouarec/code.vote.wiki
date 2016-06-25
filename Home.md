@@ -25,7 +25,7 @@ the voting can begin !
 ***
 
 
-### Voting periode
+### Voting period
 
 1. The **voter** choses her answer to the questions and encrypts her ballot in the web browser.
 2. The **voter** validates the ballot and signs it using the authentication method setup by the **administrator**. Une copie est conservée sur son ordinateur.
