@@ -13,8 +13,10 @@ It will generate two files, `XXXXXXXX.pubkey` and `XXXXXXXX.privkey`, containing
 
 2. keep `XXXXXXXX.privkey` with extreme care 
 3. send `XXXXXXXX.pubkey` to the **Administrator**.
+4. erase the files on the server with command 'rm -f *'
 
-4. When the election is open, you must check that your public key is present in the published `public_keys.jsons`of the **bulletin board**.
+
+When the election is open, you must check that your public key is present in the published `public_keys.jsons`of the **bulletin board**.
 
 ### Decrypt the results
 
