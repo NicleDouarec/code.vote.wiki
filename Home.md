@@ -7,7 +7,7 @@ this document gives you a line by line description of what's required to setup a
 ### creation of the voting instance.
 
 1. [**root**](https://github.com/NicleDouarec/code.vote/wiki/Root's-guide) provisions and configure the server and the user types forming the voting system.
-2. Access codes to [**root**](https://github.com/NicleDouarec/code.vote/wiki/Root's-guide) are then destroyed.
+2. Access to the server by [**root**](https://github.com/NicleDouarec/code.vote/wiki/Root's-guide) is then disabled.
 
 ### configuring the election
 
