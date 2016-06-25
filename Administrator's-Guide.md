@@ -26,7 +26,7 @@ Please ask us to create a server instance for you
 `belenios-tool mkelection --uuid $UUID --group default.json --template questions.json`
 to generate `election.json`
 
-4. Publish `$UUID` on the bulletin board and notify the **trustees** and the **census**
+4. end `$UUID` to the [**census**](https://github.com/NicleDouarec/code.vote/wiki/Census-Guide)
 5. check the published `election.json`,`public_keys.jsons`, `public_creds.txt` and create an empty`ballots.jsons`files
 
 ### Tallying the election
