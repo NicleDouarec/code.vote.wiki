@@ -7,13 +7,14 @@ Login to your code.vote server with your userid and password
 
 1. Generate a trustee keypair with the command line :
 
-      belenios-tool trustee-keygen
+        belenios-tool trustee-keygen --group /home/belenios/bin/demo/groups/default.json
 
 It will generate two files, `XXXXXXXX.public` and `XXXXXXXX.private`, containing respectively the public and the private key.
 
 2. keep the private key with extreme care 
-3. publish the public key file to the **bulletin board**.
-4. When the election is open, you must check that your public key is present in the published `public_keys.jsons`.
+3. send the public key file to the **Administrator**.
+
+4. When the election is open, you must check that your public key is present in the published `public_keys.jsons`of the **bulletin board**.
 
 ### Decrypt the results
 
