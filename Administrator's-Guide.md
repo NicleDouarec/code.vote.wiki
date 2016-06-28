@@ -26,9 +26,8 @@ The election fingerprint, displayed on the [**bulletin board**](https://github.c
  1. check  `election.json`,`public_keys.jsons`, `public_creds.txt` and `ballots.jsons`files
  2. Concatenate the `XXXXX_decryption.json` published by each trustee into a `partial_decryptions.jsons`, in the same order as in
     `public_keys.jsons`.
- 3. Run `belenios-tool finalize`.  It will create
-    `result.json`. 
-Publish this file on the [**bulletin board**](https://github.com/NicleDouarec/code.vote/wiki/Bulletin-Board), along with the files listed in the first step above. The whole set will enable universal
+ 3. Run `belenios-tool finalize`.  It will create `result.json`. 
+ 4. Publish this file on the [**bulletin board**](https://github.com/NicleDouarec/code.vote/wiki/Bulletin-Board), along with the files listed in the first step above. The whole set will enable universal
     verifiability.
 
 Note: `partial_decryptions.jsons` is a temporary file whose contents is embedded in `result.json`, so it can be discarded.
