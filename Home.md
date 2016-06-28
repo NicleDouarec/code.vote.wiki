@@ -6,12 +6,12 @@ this document gives you a line by line description of what's required to setup a
 
 ### creation of the voting instance.
 
-1. [**root**](https://github.com/NicleDouarec/code.vote/wiki/Root's-guide) provisions and configure the server and the user types forming the voting system.
-2. Access to the server by [**root**](https://github.com/NicleDouarec/code.vote/wiki/Root's-guide) is then disabled.
+1. [**root**](https://github.com/NicleDouarec/code.vote/wiki/Root's-guide) forms the voting system by provisioning and configuring the server, the user types and generating the election #UUID.
+2. Access to the server by [**root**](https://github.com/NicleDouarec/code.vote/wiki/Root's-guide) requires all parties (admin, census and trustees) to physically be together.
 
 ### configuring the election
 
-1. [**administrator**](https://github.com/NicleDouarec/code.vote/wiki/Administrator's-Guide) initializes the election parameters : election '#UUID', poll type, questions asked choice of answers and options, start and end times of voting period..
+1. [**administrator**](https://github.com/NicleDouarec/code.vote/wiki/Administrator's-Guide) configures the election : poll type, questions asked choice of answers and options, start and end times of voting period..
 2. [**Trustees**](https://github.com/NicleDouarec/code.vote/wiki/Trustee's-Guide) generate their private and public tallying keys and send the public keys to the [**administrator**](https://github.com/NicleDouarec/code.vote/wiki/Administrator's-Guide)
 
 ### creating the voter's list
