@@ -12,7 +12,7 @@ Login to your code.vote server with your userid and password
 It will generate two files, `XXXXXXXX.pubkey` and `XXXXXXXX.privkey`, containing respectively the public and the private key.
 
 2. keep `XXXXXXXX.privkey` with extreme care 
-3. send `XXXXXXXX.pubkey` to the **Administrator**.
+3. sPublish `XXXXXXXX.pubkey` on the [**bulletin board**](https://github.com/NicleDouarec/code.vote/wiki/Bulletin-Board)
 4. erase the files on the server with command `rm -f *`
 
 
