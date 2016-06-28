@@ -12,9 +12,12 @@ login to your code.vote server with your userid and password
 
       `belenios-tool mkelection --uuid $UUID --group default.json --template questions.json`
 
-to generate `election.json`
+to generate `election.json`.
 
-the fingerprint of the election is 
+The election fingerprint, displayed on the [**bulletin board**](https://github.com/NicleDouarec/code.vote/wiki/Bulletin-Board), is the compact Base64 encoding of the SHA256 of 'election.json'. It can be computed from a POSIX shell by piping it into:
+
+      sha256sum | xxd -r -p | base64
+
 
 3. Check the published `election.json`,`public_keys.jsons`, `public_creds.txt` and create an empty`ballots.jsons`files
 
@@ -25,7 +28,7 @@ the fingerprint of the election is
     `public_keys.jsons`.
  3. Run `belenios-tool finalize`.  It will create
     `result.json`. 
-Publish this file on the **bulletin board**, along with the files listed in the first step above. The whole set will enable universal
+Publish this file on the [**bulletin board**](https://github.com/NicleDouarec/code.vote/wiki/Bulletin-Board), along with the files listed in the first step above. The whole set will enable universal
     verifiability.
 
 Note: `partial_decryptions.jsons` is a temporary file whose contents is embedded in `result.json`, so it can be discarded.
