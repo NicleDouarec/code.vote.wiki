@@ -30,5 +30,5 @@ It will generate three files with `N` lines:
 4. keep a copy of `TTTTTT.privcreds` in a safe place
 
 5. erase all files with command line 
-        rm -f *
+          rm -f *
 
