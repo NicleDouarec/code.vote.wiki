@@ -6,11 +6,14 @@ login to your code.vote server with your userid and password
     
 ### setting up the election 
 
-1. Edit `questions.json`
+1. Edit `template.json`and `metadata.json, for example :
+
+        nano $DIR/template.json
+        nano $DIR/metadata.json
 
 2. create the **bulletin board**
 
-      `belenios-tool mkelection --uuid $UUID --group default.json --template questions.json`
+      `belenios-tool mkelection --uuid $UUID --group $GROUP --dir $DIR --template $DIR/template.json`
 
 to generate `election.json`.
 
