@@ -14,11 +14,11 @@ It will generate two files, `XXXXXXXX.pubkey` and `XXXXXXXX.privkey`, containing
 2. keep `XXXXXXXX.privkey` with extreme care 
 3. post `XXXXXXXX.pubkey` on the [**bulletin board**](https://github.com/NicleDouarec/code.vote/wiki/Bulletin-Board)
 
-     cat *.pubkey >> $DIR/public_keys.jsons
+      cat *.pubkey >> $DIR/public_keys.jsons
 
 4. erase the files on the server with command
 
-     rm -f *
+      rm -f *
 
 
 When the election is open, you must check that your public key is present in the published `public_keys.jsons`of the **bulletin board**.
