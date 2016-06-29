@@ -9,7 +9,7 @@ login to your code.vote server with your userid and password
 1. Edit `template.json`and `metadata.json, for example :
 
         nano $DIR/template.json
-        nano $DIR/metadata.json
+nano $DIR/metadata.json
 
 2. create the **bulletin board**
 
