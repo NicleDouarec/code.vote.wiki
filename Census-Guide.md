@@ -24,11 +24,11 @@ It will generate three files with `N` lines:
 
 1. publish `TTTTTT.pubcreds`as `public_creds.txt` to the [**bulletin board**](https://github.com/NicleDouarec/code.vote/wiki/Bulletin-Board)
 
-      cat *.pubcreds >> $DIR/public_creds.txt
+        cat *.pubcreds >> $DIR/public_creds.txt
 
 3. distribute to each voter the private voting key corresponding to her identifier as per `TTTTTT.privcreds`
 4. keep a copy of `TTTTTT.privcreds` in a safe place
 
 5. erase all files with command line 
-      rm -f *
+        rm -f *
 
