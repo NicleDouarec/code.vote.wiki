@@ -31,5 +31,5 @@ It will generate three files with `N` lines:
 
 5. erase all files with command line
 
-          rm -f *
+        rm -f *
 
