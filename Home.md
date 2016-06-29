@@ -38,6 +38,8 @@ Furthermore at any time :
 - A **voter** can check that her ballot is in the ballot box of the [**bulletin board**](https://github.com/NicleDouarec/code.vote/wiki/Bulletin-Board).
 - Any internet user can check the validity of all ballots posted in the ballot box of the [**bulletin board**](https://github.com/NicleDouarec/code.vote/wiki/Bulletin-Board).
 
+***
+
 ### Tallying
 
 1. [**administrator**](https://github.com/NicleDouarec/code.vote/wiki/Administrator's-Guide) terminates the election, the [**bulletin board**](https://github.com/NicleDouarec/code.vote/wiki/Bulletin-Board) is definitely set to read only
