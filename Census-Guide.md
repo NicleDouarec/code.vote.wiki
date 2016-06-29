@@ -29,6 +29,7 @@ It will generate three files with `N` lines:
 3. distribute to each voter the private voting key corresponding to her identifier as per `TTTTTT.privcreds`
 4. keep a copy of `TTTTTT.privcreds` in a safe place
 
-5. erase all files with command line 
+5. erase all files with command line
+
           rm -f *
 
