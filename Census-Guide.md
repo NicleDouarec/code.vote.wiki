@@ -26,8 +26,9 @@ It will generate three files with `N` lines:
 
       cat *.pubcreds >> $DIR/public_creds.txt
 
-3. distribute to each voter the private voting key corresponding to her identifier as per `TTTTTT.privcreds'
-4. keep a copy of `TTTTTT.privcreds' in a safe place
+3. distribute to each voter the private voting key corresponding to her identifier as per `TTTTTT.privcreds`
+4. keep a copy of `TTTTTT.privcreds` in a safe place
 
-5. erase all files with command line `rm -f *`
+5. erase all files with command line 
+      rm -f *
 
