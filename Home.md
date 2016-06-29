@@ -12,12 +12,12 @@ this document gives you a line by line description of what's required to setup a
 ### configuring the election
 
 1. [**administrator**](https://github.com/NicleDouarec/code.vote/wiki/Administrator's-Guide) configures the election : poll type, questions asked choice of answers and options, start and end times of voting period..
-2. [**Trustees**](https://github.com/NicleDouarec/code.vote/wiki/Trustee's-Guide) generate their private and public tallying keys and send the public keys to the [**administrator**](https://github.com/NicleDouarec/code.vote/wiki/Administrator's-Guide)
+2. [**Trustees**](https://github.com/NicleDouarec/code.vote/wiki/Trustee's-Guide) generate their private and public tallying keys and post their public key to the [**bulletin board**](https://github.com/NicleDouarec/code.vote/wiki/Bulletin-Board)
 
 ### creating the voter's list
 
-1. [**census**](https://github.com/NicleDouarec/code.vote/wiki/Census-Guide) registers the **voters** and sends them their private voting key as welle a an authentification method. at any time the voters personal data are captured or stored by [**census**](https://github.com/NicleDouarec/code.vote/wiki/Census-Guide).
-2. Once the registering is closed,  [**census**](https://github.com/NicleDouarec/code.vote/wiki/Census-Guide) sends the voters public keys file to the election [**administrator**](https://github.com/NicleDouarec/code.vote/wiki/Administrator's-Guide)
+1. [**census**](https://github.com/NicleDouarec/code.vote/wiki/Census-Guide) registers the **voters** and sends them their private voting key as well as an authentification method. At any time the voters personal data are captured or stored by [**census**](https://github.com/NicleDouarec/code.vote/wiki/Census-Guide).
+2. Once the registering is closed,  [**census**](https://github.com/NicleDouarec/code.vote/wiki/Census-Guide) posts the voters public keys file to the [**bulletin board**](https://github.com/NicleDouarec/code.vote/wiki/Bulletin-Board)
 
 the voting can begin !
 
@@ -34,7 +34,7 @@ the voting can begin !
 
 Furthermore at any time :
 
-- before the closig of the voting period, a **voter** can amend her vote. The last posted ballot is used for tallying. others are ignored.
+- before the closing of the voting period, a **voter** can amend her vote. The last posted ballot is used for tallying. others are ignored.
 - A **voter** can check that her ballot is in the ballot box of the [**bulletin board**](https://github.com/NicleDouarec/code.vote/wiki/Bulletin-Board).
 - Any internet user can check the validity of all ballots posted in the ballot box of the [**bulletin board**](https://github.com/NicleDouarec/code.vote/wiki/Bulletin-Board).
 
